@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara Skylines",
+  "description": "Simulasi pembangunan kota 3D realistis terinspirasi Cities: Skylines dengan siklus siang-malam, lalu lintas hidup, dan kontrol sentuh responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
